@@ -13,7 +13,7 @@ credentials-binding:1.24
 credentials:2.3.14
 display-url-api:2.3.4
 durable-task:1.35
-echarts-api:4.9.0-2
+echarts-api:4.9.0-4
 email-ext:2.80
 font-awesome-api:5.15.1-1
 git-client:3.5.1
