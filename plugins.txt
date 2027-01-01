@@ -75,4 +75,4 @@ workflow-scm-step:2.11
 workflow-step-api:2.23
 workflow-support:3.7
 ws-cleanup:0.38
-github-checks:1.0.7
+github-checks:1.0.19
