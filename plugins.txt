@@ -1,7 +1,7 @@
 ace-editor:1.1
 ant:1.11
 antisamy-markup-formatter:2.1
-apache-httpcomponents-client-4-api:4.5.10-2.0
+apache-httpcomponents-client-4-api:4.5.14-269.vfa_2321039a_83
 bootstrap4-api:4.5.3-1
 bouncycastle-api:2.18
 branch-api:2.6.3
